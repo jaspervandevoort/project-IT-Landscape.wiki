@@ -1,7 +1,7 @@
 # Welkom bij mijn Wiki voor het vak IT-Landscape
 
 ## Inhoud:
-[### 1. Docker](https://github.com/jaspervandevoort/project-IT-Landscape/wiki/Docker)
+### 1. Docker
  * Inleiding tot Docker,
  * Installatie-instructies
  * Basiscommando's
